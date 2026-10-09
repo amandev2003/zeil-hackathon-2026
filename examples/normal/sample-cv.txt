@@ -1,0 +1,13 @@
+Alex Morgan
+Software Developer
+
+Summary
+I build accessible web tools for small teams. I work with React and TypeScript and use Python and SQL for data analysis.
+
+Experience
+Product Engineering Intern, Sample Studio
+Built a React and TypeScript dashboard with a designer and presented weekly updates.
+Used Python and SQL to clean product data and explain findings to stakeholders.
+
+Projects
+Created a small GitHub portfolio project to document frontend experiments.
